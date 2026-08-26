@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>m² — شريكك في كل متر مربع | تنظيم فعاليات</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjE2IiBmaWxsPSIjZTViOGE1Ii8+PHJlY3QgeD0iMjIiIHk9IjIwIiB3aWR0aD0iNTYiIGhlaWdodD0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iNDQiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSI1NCIgZmlsbD0iI2ZmZmZmZiI+bTwvdGV4dD48dGV4dCB4PSI3MiIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjI4IiBmaWxsPSIjZmZmZmZmIj4yPC90ZXh0Pjwvc3ZnPg==">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjE2IiBmaWxsPSIjZTViOGE1Ii8+PHJlY3QgeD0iMjIiIHk9IjIwIiB3aWR0aD0iNTYiIGhlaWdodD0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iNDQiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSI1NCIgZmlsbD0iI2ZmZmZmZiI+bTwvdGV4dD48dGV4dCB4PSI3MiIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjI4IiBmaWxsPSIjZmZmZmZmIj4yPC90ZXh0Pjwvc3ZnPg==">
+<meta name="description" content="m² لتنظيم الفعاليات — مؤتمرات، إطلاق منتجات. شريكك في كل متر مربع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* exact card: blush face with white text & logo */
+  --ink:#e5b8a5;
+  --ink2:#dba996;
+  --ink3:#d4a18d;
+  --gold:#ffffff;
+  --gold-2:#fefdfa;
+  --gold-dim:rgba(255,255,255,.85);
+  --bone:#ffffff;
+  --muted:#ffffff;
+  --line:rgba(255,255,255,.4);
+  --ghost:rgba(255,255,255,.16);
+  --ghost-h:rgba(255,255,255,.44);
+  --on-gold:#6c3d29;
+  --hdr:rgba(229,184,165,.82);
+  --hdr2:rgba(229,184,165,.97);
+  --max:1160px;
+  --serif-en:"Cormorant Garamond",serif;
+  --display:"Amiri",serif;
+  --body:"Almarai",sans-serif;
+}
+/* slightly heavier body strokes for crisp reading */
+body{font-weight:400}
+html[lang="en"]{
+  --display:"Cormorant Garamond",serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--bone);
+  font-family:var(--body);
+  font-weight:300;
+  line-height:1.9;
+  overflow-x:hidden;
+  transition:background .5s,color .5s;
+}
+html[lang="en"] body{line-height:1.7}
+::selection{background:var(--gold);color:var(--on-gold)}
+a{color:inherit;text-decoration:none}
+
+/* ---------- ruler progress (signature) ---------- */
+.ruler-progress{
+  position:fixed;top:0;right:0;left:0;height:14px;z-index:60;
+  background:
+    repeating-linear-gradient(to left,var(--gold-dim) 0 1px,transparent 1px 12px),
+    repeating-linear-gradient(to left,var(--gold) 0 1px,transparent 1px 60px);
+  background-size:100% 6px,100% 14px;
+  background-repeat:no-repeat;
+  background-position:top right;
+  -webkit-mask:linear-gradient(to left,#000 var(--scroll,0%),transparent var(--scroll,0%));
+          mask:linear-gradient(to left,#000 var(--scroll,0%),transparent var(--scroll,0%));
+  pointer-events:none;
+}
+html[dir="ltr"] .ruler-progress{
+  -webkit-mask:linear-gradient(to right,#000 var(--scroll,0%),transparent var(--scroll,0%));
+          mask:linear-gradient(to right,#000 var(--scroll,0%),transparent var(--scroll,0%));
+}
+
+/* ---------- nav ---------- */
+header{
+  position:fixed;inset-inline:0;top:0;z-index:50;
+  padding:22px clamp(20px,5vw,64px) 14px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  transition:background .4s,backdrop-filter .4s,padding .4s;
+}
+header.scrolled{
+  background:var(--hdr);
+  backdrop-filter:blur(14px);
+  padding-top:12px;padding-bottom:12px;
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .mark{width:44px;height:44px;flex:none}
+.brand .word{
+  font-family:var(--serif-en);
+  font-size:26px;color:var(--gold);letter-spacing:.04em;line-height:1;
+}
+.brand .word sup{font-size:.55em}
+nav{display:flex;align-items:center;gap:14px}
+nav ul{display:flex;align-items:center;gap:clamp(16px,2.6vw,36px);list-style:none}
+nav ul a{
+  font-size:14px;color:var(--bone);opacity:.75;
+  padding-bottom:4px;border-bottom:1px solid transparent;
+  transition:opacity .3s,border-color .3s;
+}
+nav ul a:hover,nav ul a:focus-visible{opacity:1;border-color:var(--gold)}
+.nav-cta{
+  border:1px solid var(--gold);color:var(--gold)!important;opacity:1!important;
+  padding:9px 22px!important;border-bottom:1px solid var(--gold)!important;
+  transition:background .3s,color .3s;
+}
+.nav-cta:hover{background:var(--gold);color:var(--on-gold)!important}
+
+/* toggles */
+.toggles{display:flex;align-items:center;gap:10px}
+.tgl{
+  background:transparent;border:1px solid var(--line);color:var(--gold);
+  font-family:var(--body);font-size:13px;letter-spacing:.06em;
+  height:36px;min-width:36px;padding:0 12px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  transition:border-color .3s,background .3s;
+}
+.tgl:hover,.tgl:focus-visible{border-color:var(--gold);background:var(--ghost)}
+.tgl svg{width:16px;height:16px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+.menu-btn{display:none;background:none;border:none;cursor:pointer;width:38px;height:38px;position:relative}
+.menu-btn span{position:absolute;right:6px;left:6px;height:1.5px;background:var(--gold);transition:.3s}
+.menu-btn span:nth-child(1){top:12px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:26px}
+
+/* ---------- hero ---------- */
+.hero{
+  min-height:100svh;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:clamp(24px,5vw,80px);
+  max-width:var(--max);margin:0 auto;
+  padding:150px clamp(20px,5vw,64px) 80px;
+  position:relative;
+}
+.hero-copy .eyebrow{
+  display:flex;align-items:center;gap:14px;
+  color:var(--gold);font-size:13px;letter-spacing:.35em;
+  font-family:var(--serif-en);text-transform:uppercase;
+  margin-bottom:26px;
+}
+.eyebrow::before{content:"";width:46px;height:1px;background:var(--gold)}
+.hero h1{
+  font-family:var(--display);
+  font-weight:700;
+  font-size:clamp(40px,6.2vw,76px);
+  line-height:1.45;
+  color:var(--bone);
+}
+html[lang="en"] .hero h1{font-weight:600;line-height:1.15;font-size:clamp(44px,6.6vw,84px)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+html[lang="en"] .hero h1 em{font-style:italic}
+.hero .sub{margin-top:26px;max-width:48ch;color:var(--muted);font-size:17px}
+.hero-actions{margin-top:44px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-block;padding:16px 40px;font-size:15px;font-weight:400;
+  border:1px solid var(--gold);transition:.35s;cursor:pointer;background:transparent;
+  font-family:var(--body);
+}
+.btn-solid{background:var(--gold);color:var(--on-gold);font-weight:700}
+.btn-solid:hover{background:var(--gold-2);border-color:var(--gold-2)}
+.btn-ghost{color:var(--gold)}
+.btn-ghost:hover{background:var(--ghost)}
+
+/* hero mark — recreated logo, draws itself */
+.hero-mark{display:flex;justify-content:center;align-items:center}
+.hero-mark svg{width:min(100%,420px);height:auto;overflow:visible}
+.frame-path{
+  fill:none;stroke:var(--gold);stroke-width:6;
+  stroke-dasharray:3600;stroke-dashoffset:3600;
+  animation:draw 2.2s .3s cubic-bezier(.6,0,.2,1) forwards;
+}
+.ticks line{stroke:var(--gold);stroke-width:5;opacity:0;animation:tick .5s forwards}
+.m-letter{font-family:var(--serif-en);fill:var(--gold);opacity:0;animation:fadeUp 1s 1.4s forwards}
+.mark-tagline{opacity:0;animation:fadeUp 1s 2s forwards}
+.mark-tagline text{fill:var(--gold)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes tick{to{opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.scroll-hint{
+  position:absolute;bottom:34px;right:50%;transform:translateX(50%);
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  color:var(--gold-dim);font-size:11px;letter-spacing:.3em;font-family:var(--serif-en);
+}
+html[dir="ltr"] .scroll-hint{right:auto;left:50%;transform:translateX(-50%)}
+.scroll-hint::after{
+  content:"";width:1px;height:48px;
+  background:linear-gradient(var(--gold),transparent);
+  animation:drip 2.4s infinite;
+}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- section scaffolding + ruler divider ---------- */
+section{padding:clamp(80px,10vw,130px) clamp(20px,5vw,64px);position:relative}
+.wrap{max-width:var(--max);margin:0 auto}
+.section-head{margin-bottom:clamp(44px,6vw,72px)}
+.section-head .eyebrow{
+  display:flex;align-items:center;gap:14px;
+  color:var(--gold);font-size:12px;letter-spacing:.35em;
+  font-family:var(--serif-en);text-transform:uppercase;margin-bottom:18px;
+}
+.section-head h2{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(30px,4vw,48px);line-height:1.5;
+}
+html[lang="en"] .section-head h2{font-weight:600;line-height:1.2}
+.section-head p{color:var(--muted);max-width:62ch;margin-top:14px}
+
+.ruler-divider{
+  max-width:var(--max);margin:0 auto;height:18px;
+  background:
+    repeating-linear-gradient(to left,var(--line) 0 1px,transparent 1px 14px),
+    repeating-linear-gradient(to left,var(--gold-dim) 0 1px,transparent 1px 70px);
+  background-size:100% 8px,100% 18px;
+  background-repeat:no-repeat;background-position:bottom right;
+  border-bottom:1px solid var(--line);
+}
+
+/* ---------- services ---------- */
+.services-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  border-top:1px solid var(--line);border-right:1px solid var(--line);
+}
+html[dir="ltr"] .services-grid{border-right:none;border-left:1px solid var(--line)}
+.service{
+  border-bottom:1px solid var(--line);border-left:1px solid var(--line);
+  padding:clamp(28px,4vw,52px);
+  position:relative;overflow:hidden;
+  transition:background .4s;
+}
+html[dir="ltr"] .service{border-left:none;border-right:1px solid var(--line)}
+.service::after{
+  content:attr(data-m);
+  position:absolute;bottom:-18px;inset-inline-end:18px;
+  font-family:var(--serif-en);font-size:110px;line-height:1;
+  color:transparent;-webkit-text-stroke:1px var(--ghost);
+  pointer-events:none;transition:.5s;
+}
+.service:hover{background:var(--ink2)}
+.service:hover::after{-webkit-text-stroke-color:var(--ghost-h);transform:translateY(-8px)}
+.service h3{
+  font-family:var(--display);font-weight:700;font-size:24px;
+  color:var(--gold);margin-bottom:12px;
+}
+html[lang="en"] .service h3{font-weight:600;font-size:27px}
+.service p{color:var(--muted);font-size:15px;max-width:44ch}
+.service .tags{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.service .tags span{
+  font-size:12px;color:var(--gold);border:1px solid var(--line);
+  padding:4px 12px;border-radius:99px;opacity:.9;
+}
+
+/* ---------- measure / stats ---------- */
+.measure{background:var(--ink2);transition:background .5s}
+.measure-strip{display:grid;grid-template-columns:repeat(4,1fr);border-right:1px solid var(--line)}
+html[dir="ltr"] .measure-strip{border-right:none;border-left:1px solid var(--line)}
+.measure-item{
+  border-left:1px solid var(--line);
+  padding:clamp(20px,3vw,40px) clamp(16px,2.5vw,36px);
+  position:relative;
+}
+html[dir="ltr"] .measure-item{border-left:none;border-right:1px solid var(--line)}
+.measure-item::before{content:"";position:absolute;top:0;inset-inline-start:0;width:1px;height:26px;background:var(--gold)}
+.measure-item .num{
+  font-family:var(--serif-en);font-size:clamp(40px,5vw,64px);
+  color:var(--gold);line-height:1.1;
+}
+.measure-item .num i{font-style:normal;font-size:.45em;vertical-align:super}
+.measure-item .lbl{color:var(--muted);font-size:14px;margin-top:6px}
+
+/* ---------- process ---------- */
+.process-line{
+  position:relative;display:grid;grid-template-columns:repeat(4,1fr);
+  gap:clamp(20px,3vw,40px);margin-top:10px;
+}
+.process-line::before{
+  content:"";position:absolute;top:7px;right:0;left:0;height:1px;
+  background:repeating-linear-gradient(to left,var(--gold-dim) 0 1px,transparent 1px 12px);
+}
+.step{padding-top:34px;position:relative}
+.step::before{content:"";position:absolute;top:0;inset-inline-start:0;width:1px;height:15px;background:var(--gold)}
+.step .cm{
+  font-family:var(--serif-en);color:var(--gold-dim);font-size:13px;letter-spacing:.2em;
+  position:absolute;top:-30px;inset-inline-start:0;
+}
+.step h3{font-family:var(--display);font-size:21px;color:var(--gold);font-weight:700;margin-bottom:8px}
+html[lang="en"] .step h3{font-weight:600;font-size:24px}
+.step p{color:var(--muted);font-size:14.5px}
+
+/* ---------- quote band ---------- */
+.band{background:linear-gradient(180deg,var(--ink) 0%,var(--ink3) 50%,var(--ink) 100%)}
+.quote-wrap{max-width:880px;margin:0 auto;text-align:center}
+.quote-wrap .qmark{font-family:var(--serif-en);font-size:90px;line-height:.4;color:var(--gold);display:block;margin-bottom:30px}
+.quote-wrap blockquote{
+  font-family:var(--display);font-size:clamp(24px,3.4vw,38px);
+  line-height:1.8;color:var(--bone);font-weight:400;
+}
+html[lang="en"] .quote-wrap blockquote{line-height:1.4;font-style:italic}
+.quote-wrap cite{display:block;margin-top:28px;font-style:normal;color:var(--gold);font-size:14px;letter-spacing:.15em}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,90px)}
+.contact-info p{color:var(--muted);max-width:46ch}
+.contact-rows{margin-top:36px;display:grid;gap:0}
+.c-row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+  padding:18px 0;border-bottom:1px solid var(--line);font-size:15px;
+}
+.c-row .k{color:var(--gold);font-size:13px;letter-spacing:.1em}
+.c-row .v{color:var(--bone)}
+form{display:grid;gap:22px}
+.field{display:grid;gap:8px}
+.field label{font-size:13px;color:var(--gold);letter-spacing:.08em}
+.field input,.field select,.field textarea{
+  background:transparent;border:none;border-bottom:1px solid var(--line);
+  padding:12px 2px;color:var(--bone);font-family:var(--body);font-size:16px;
+  transition:border-color .3s;border-radius:0;
+}
+.field select{appearance:none;cursor:pointer}
+.field select option{background:var(--ink2);color:var(--bone)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom-color:var(--gold)}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted);opacity:.7}
+.field textarea{resize:vertical;min-height:96px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+form .btn-solid{justify-self:start;margin-top:8px;border-radius:0}
+.form-note{font-size:12.5px;color:var(--gold-dim)}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:40px clamp(20px,5vw,64px)}
+.foot{
+  max-width:var(--max);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
+}
+.foot .tag{font-family:var(--serif-en);font-size:13px;letter-spacing:.25em;color:var(--gold-dim);text-transform:uppercase}
+.foot .ar-tag{font-family:"Amiri",serif;color:var(--gold);font-size:16px}
+
+/* ---------- success popup ---------- */
+.modal{
+  position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;
+  padding:24px;background:rgba(58,28,20,.6);backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;
+}
+.modal.show{opacity:1;visibility:visible}
+.modal-card{
+  position:relative;width:min(440px,100%);text-align:center;
+  background:var(--ink2);border:1px solid var(--line);
+  padding:clamp(34px,5vw,52px) clamp(24px,4vw,40px);
+  transform:translateY(16px) scale(.97);transition:transform .4s cubic-bezier(.2,.7,.2,1);
+}
+.modal.show .modal-card{transform:none}
+.modal-card::before,.modal-card::after{
+  content:"";position:absolute;width:26px;height:26px;border:1px solid var(--gold);
+}
+.modal-card::before{top:-1px;inset-inline-start:-1px;border-inline-end:none;border-bottom:none}
+.modal-card::after{bottom:-1px;inset-inline-end:-1px;border-inline-start:none;border-top:none}
+.modal-x{
+  position:absolute;top:12px;inset-inline-end:14px;background:none;border:none;
+  color:var(--muted);font-size:26px;line-height:1;cursor:pointer;transition:color .3s;
+}
+.modal-x:hover{color:var(--gold)}
+.modal-check{margin:0 auto 22px}
+.modal-check svg{width:62px;height:62px;fill:none;stroke:var(--gold);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.modal-check circle{opacity:.4;stroke-dasharray:151;stroke-dashoffset:151}
+.modal-check path{stroke-dasharray:40;stroke-dashoffset:40}
+.modal.show .modal-check circle{animation:dash .5s .1s forwards}
+.modal.show .modal-check path{animation:dash .45s .45s forwards}
+@keyframes dash{to{stroke-dashoffset:0}}
+.modal-card h3{font-family:var(--display);font-weight:700;font-size:26px;color:var(--gold);margin-bottom:12px}
+html[lang="en"] .modal-card h3{font-weight:600}
+.modal-card p{color:var(--muted);font-size:15px;margin-bottom:26px;line-height:1.8}
+.modal-card .btn-solid{border-radius:0}
+
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.6,.2,1),transform .9s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  nav ul li a:not(.nav-cta){font-size:13px}
+}
+@media (max-width:920px){
+  .hero{grid-template-columns:1fr;padding-top:130px;text-align:center}
+  .hero-copy .eyebrow{justify-content:center}
+  .eyebrow::before{display:none}
+  .hero .sub{margin-inline:auto}
+  .hero-actions{justify-content:center}
+  .hero-mark{order:-1}
+  .hero-mark svg{width:min(60vw,300px)}
+  .measure-strip{grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}
+  .process-line{grid-template-columns:1fr 1fr;row-gap:56px}
+  .contact-grid{grid-template-columns:1fr}
+  nav ul{
+    position:fixed;inset:0;background:var(--hdr2);backdrop-filter:blur(10px);
+    flex-direction:column;align-items:center;justify-content:center;gap:34px;
+    transform:translateY(-105%);transition:transform .45s cubic-bezier(.6,0,.2,1);
+  }
+  nav ul.open{transform:none}
+  nav ul a{font-size:20px}
+  .menu-btn{display:block;z-index:70}
+  .menu-btn.open span:nth-child(1){top:19px;transform:rotate(45deg)}
+  .menu-btn.open span:nth-child(2){opacity:0}
+  .menu-btn.open span:nth-child(3){top:19px;transform:rotate(-45deg)}
+}
+@media (max-width:600px){
+  .services-grid{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .scroll-hint{display:none}
+  .brand .word{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}
+  .frame-path{stroke-dashoffset:0}
+  .ticks line,.m-letter,.mark-tagline{opacity:1}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="ruler-progress" aria-hidden="true"></div>
+
+<header id="header">
+  <a class="brand" href="#top" aria-label="m²">
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M8 8 H92 V92 H8 Z" fill="none" stroke="var(--gold)" stroke-width="3"/>
+      <text x="46" y="68" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="56" fill="var(--gold)">m</text>
+      <text x="72" y="42" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="26" fill="var(--gold)">2</text>
+    </svg>
+    <span class="word">m<sup>2</sup></span>
+  </a>
+  <nav aria-label="Main navigation">
+    <div class="toggles">
+      <button class="tgl" id="langTgl" aria-label="Switch language">EN</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul id="navList">
+      <li><a href="#services" data-i18n="nav_services">خدماتنا</a></li>
+      <li><a href="#process" data-i18n="nav_process">كيف نعمل</a></li>
+      <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+      <li><a class="nav-cta" href="#contact" data-i18n="nav_cta">احجز استشارتك</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Events · m²</p>
+    <h1 data-i18n="hero_h1">شريكك في <em>كل متر مربع</em><br>من فعاليتك القادمة</h1>
+    <p class="sub" data-i18n="hero_sub">من أول فكرة حتى مغادرة آخر ضيف، نصمّم فعالياتك وننفّذها بعنايةٍ تُقاس بالتفاصيل لا بالمساحة. مؤتمرات، إطلاق علامات، ولحظات لا تتكرّر.</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="#contact" data-i18n="hero_cta1">ابدأ التخطيط معنا</a>
+      <a class="btn btn-ghost" href="#services" data-i18n="hero_cta2">تعرّف على خدماتنا</a>
+    </div>
+  </div>
+
+  <div class="hero-mark" aria-hidden="true">
+    <svg viewBox="0 0 520 520">
+      <path class="frame-path" d="M60 60 H460 V460 H60 Z"/>
+      <g class="ticks">
+        <line x1="436" y1="200" x2="460" y2="200" style="animation-delay:1.0s"/>
+        <line x1="444" y1="225" x2="460" y2="225" style="animation-delay:1.05s"/>
+        <line x1="444" y1="250" x2="460" y2="250" style="animation-delay:1.1s"/>
+        <line x1="436" y1="275" x2="460" y2="275" style="animation-delay:1.15s"/>
+        <line x1="444" y1="300" x2="460" y2="300" style="animation-delay:1.2s"/>
+        <line x1="444" y1="325" x2="460" y2="325" style="animation-delay:1.25s"/>
+        <line x1="436" y1="350" x2="460" y2="350" style="animation-delay:1.3s"/>
+        <line x1="444" y1="375" x2="460" y2="375" style="animation-delay:1.35s"/>
+        <line x1="444" y1="400" x2="460" y2="400" style="animation-delay:1.4s"/>
+        <line x1="436" y1="425" x2="460" y2="425" style="animation-delay:1.45s"/>
+        <line x1="200" y1="436" x2="200" y2="460" style="animation-delay:1.1s"/>
+        <line x1="230" y1="444" x2="230" y2="460" style="animation-delay:1.15s"/>
+        <line x1="260" y1="444" x2="260" y2="460" style="animation-delay:1.2s"/>
+        <line x1="290" y1="436" x2="290" y2="460" style="animation-delay:1.25s"/>
+        <line x1="320" y1="444" x2="320" y2="460" style="animation-delay:1.3s"/>
+        <line x1="350" y1="444" x2="350" y2="460" style="animation-delay:1.35s"/>
+        <line x1="380" y1="436" x2="380" y2="460" style="animation-delay:1.4s"/>
+      </g>
+      <text class="m-letter" x="225" y="350" text-anchor="middle" font-size="260">m</text>
+      <text class="m-letter" x="375" y="200" text-anchor="middle" font-size="110" style="animation-delay:1.6s">2</text>
+      <g class="mark-tagline">
+        <text x="260" y="505" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="19" letter-spacing="4">YOUR PARTNER IN EVERY SQUARE METER</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<div class="ruler-divider" aria-hidden="true"></div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2 data-i18n="sv_h2">خدماتنا</h2>
+      <p data-i18n="sv_sub">لكل فعالية مساحتها وقصّتها. نتكفّل بها من التصميم إلى التجهيز والإدارة والتنفيذ.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal" data-m="01 m²">
+        <h3 data-i18n="sv2_h">فعاليات الشركات وإطلاق المنتجات</h3>
+        <p data-i18n="sv2_p">فعاليات تعكس هوية علامتك التجارية: حفلات إطلاق، واحتفالات سنوية، وتجارب تبقى في ذاكرة جمهورك.</p>
+        <div class="tags"><span data-i18n="sv2_t1">هوية بصرية</span><span data-i18n="sv2_t2">تجارب تفاعلية</span><span data-i18n="sv2_t3">إنتاج فني</span></div>
+      </article>
+      <article class="service reveal" data-m="02 m²">
+        <h3 data-i18n="sv3_h">المؤتمرات والمعارض</h3>
+        <p data-i18n="sv3_p">تنظيم متقن من لحظة التسجيل حتى الجلسة الختامية: الأجنحة، والصوت والصورة، وإدارة المتحدثين والحضور.</p>
+        <div class="tags"><span data-i18n="sv3_t1">تجهيز قاعات</span><span data-i18n="sv3_t2">صوت وإضاءة</span><span data-i18n="sv3_t3">إدارة حضور</span></div>
+      </article>
+      <article class="service reveal" data-m="03 m²">
+        <h3 data-i18n="sv4_h">التجهيز والإنتاج المتكامل</h3>
+        <p data-i18n="sv4_p">مسارح وشاشات وإضاءة وضيافة وتصوير وتوثيق، يديرها فريق واحد يتحمّل مسؤولية كل متر في المكان.</p>
+        <div class="tags"><span data-i18n="sv4_t1">مسارح وشاشات</span><span data-i18n="sv4_t2">ضيافة</span><span data-i18n="sv4_t3">تصوير وتوثيق</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MEASURE / STATS -->
+<section class="measure" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Measured in detail</p>
+      <h2 data-i18n="ms_h2">نقيس النجاح بالتفاصيل</h2>
+    </div>
+    <div class="measure-strip reveal">
+      <div class="measure-item"><div class="num" data-count="250" data-suffix="plus">0</div><div class="lbl" data-i18n="ms1">فعالية أنجزناها</div></div>
+      <div class="measure-item"><div class="num" data-count="120000" data-suffix="plus">0</div><div class="lbl" data-i18n="ms2">متر مربع صمّمناه وجهّزناه</div></div>
+      <div class="measure-item"><div class="num" data-count="98" data-suffix="pct">0</div><div class="lbl" data-i18n="ms3">من عملائنا يعودون إلينا</div></div>
+      <div class="measure-item"><div class="num" data-count="15" data-suffix="none">0</div><div class="lbl" data-i18n="ms4">سنوات من الخبرة الميدانية</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="ruler-divider" aria-hidden="true"></div>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">How we work</p>
+      <h2 data-i18n="pr_h2">من الفكرة إلى الفعالية</h2>
+      <p data-i18n="pr_sub">أربع مراحل واضحة، وفريق واحد يرافقك في كلٍ منها.</p>
+    </div>
+    <div class="process-line reveal">
+      <div class="step">
+        <span class="cm">25 cm</span>
+        <h3 data-i18n="pr1_h">الاستشارة</h3>
+        <p data-i18n="pr1_p">نستمع لفكرتك، نفهم جمهورك وميزانيتك، ونحدّد معًا شكل النجاح.</p>
+      </div>
+      <div class="step">
+        <span class="cm">50 cm</span>
+        <h3 data-i18n="pr2_h">التصميم</h3>
+        <p data-i18n="pr2_p">مخططات المكان، الهوية البصرية، وتصوّر ثلاثي الأبعاد قبل أي تنفيذ.</p>
+      </div>
+      <div class="step">
+        <span class="cm">75 cm</span>
+        <h3 data-i18n="pr3_h">التجهيز</h3>
+        <p data-i18n="pr3_p">تعاقدات، تجهيز فني، بروفات، وجدول زمني دقيق لكل تفصيلة.</p>
+      </div>
+      <div class="step">
+        <span class="cm">100 cm</span>
+        <h3 data-i18n="pr4_h">يوم الفعالية</h3>
+        <p data-i18n="pr4_p">فريقنا في الموقع يدير كل شيء، وأنت تستمتع باللحظة مع ضيوفك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="band">
+  <div class="quote-wrap reveal">
+    <span class="qmark">”</span>
+    <blockquote data-i18n="q_text">المساحة مجرّد أرقام… حتى نملأها بالتفاصيل.<br>عندها فقط تصبح ذكرى.</blockquote>
+  </div>
+</section>
+
+<div class="ruler-divider" aria-hidden="true"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <div class="section-head" style="margin-bottom:0">
+        <p class="eyebrow">Let's plan</p>
+        <h2 data-i18n="ct_h2">لنخطّط لفعاليتك</h2>
+        <p data-i18n="ct_sub">احكِ لنا عن مناسبتك، وسنعود إليك خلال ٢٤ ساعة باستشارة مجانية وتصوّر مبدئي.</p>
+      </div>
+      <div class="contact-rows">
+        <div class="c-row"><span class="k" data-i18n="ct_k1">هاتف / واتساب</span><span class="v" dir="ltr">+966 53 472 2213</span></div>
+        <div class="c-row"><span class="k" data-i18n="ct_k2">البريد</span><span class="v" dir="ltr">info@squaremeters.com</span></div>
+        <div class="c-row"><span class="k" data-i18n="ct_k3">المقر</span><span class="v" data-i18n="ct_v3">الرياض، السعودية</span></div>
+        <div class="c-row"><span class="k" data-i18n="ct_k3b">فرع</span><span class="v" data-i18n="ct_v3b">دمشق، سوريا</span></div>
+        <div class="c-row"><span class="k" data-i18n="ct_k4">أوقات العمل</span><span class="v" data-i18n="ct_v4">الأحد – الخميس · 10ص – 6م</span></div>
+      </div>
+    </div>
+
+    <form class="reveal" id="leadForm" novalidate>
+      <div class="two">
+        <div class="field">
+          <label for="f-name" data-i18n="f_name">الاسم</label>
+          <input id="f-name" name="name" type="text" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-phone" data-i18n="f_phone">رقم الهاتف</label>
+          <input id="f-phone" name="phone" type="tel" required autocomplete="tel" dir="ltr">
+        </div>
+      </div>
+      <div class="two">
+        <div class="field">
+          <label for="f-type" data-i18n="f_type">نوع الفعالية</label>
+          <select id="f-type" name="type" required>
+            <option value="" selected disabled data-i18n="f_opt0">اختر…</option>
+            <option data-i18n="f_opt1">مناسبة خاصة</option>
+            <option data-i18n="f_opt2">فعالية شركة / إطلاق منتج</option>
+            <option data-i18n="f_opt3">مؤتمر / معرض</option>
+            <option data-i18n="f_opt4">أخرى</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-date" data-i18n="f_date">التاريخ المتوقع</label>
+          <input id="f-date" name="date" type="text" data-i18n-ph="f_date_ph" placeholder="مثال: ١٥ مارس ٢٠٢٦ أو لم يُحدّد بعد">
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-msg" data-i18n="f_msg">حدّثنا عن فكرتك</label>
+        <textarea id="f-msg" name="message" data-i18n-ph="f_msg_ph" placeholder="عدد الضيوف، المكان إن وُجد، أي تفاصيل تهمك…"></textarea>
+      </div>
+      <button class="btn btn-solid" type="submit" data-i18n="f_send">أرسل الطلب</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- success popup -->
+<div class="modal" id="okModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="okTitle">
+  <div class="modal-card">
+    <button class="modal-x" id="okClose" aria-label="إغلاق">&times;</button>
+    <div class="modal-check" aria-hidden="true">
+      <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M16 27 l7 7 l13 -15"/></svg>
+    </div>
+    <h3 id="okTitle" data-i18n="pop_title">تم إرسال طلبك</h3>
+    <p data-i18n="pop_msg">فتحنا لك واتساب وبه تفاصيل طلبك — اضغط إرسال داخل واتساب وسنعود إليك قريبًا.</p>
+    <button class="btn btn-solid" id="okBtn" data-i18n="pop_btn">تمام</button>
+  </div>
+</div>
+
+<footer>
+  <div class="foot">
+    <a class="brand" href="#top" aria-label="m²"><span class="word" style="display:inline">m<sup>2</sup></span></a>
+    <span class="ar-tag">شريكك في كل متر مربع</span>
+    <span class="tag">Your partner in every square meter · © <span id="yr"></span> m² Events</span>
+  </div>
+</footer>
+
+<script>
+/* ================= i18n ================= */
+var I18N = {
+  ar: {
+    nav_services:"خدماتنا", nav_process:"كيف نعمل", nav_about:"من نحن", nav_cta:"احجز استشارتك",
+    hero_h1:"شريكك في <em>كل متر مربع</em><br>من فعاليتك القادمة",
+    hero_sub:"من أول فكرة حتى مغادرة آخر ضيف، نصمّم فعالياتك وننفّذها بعنايةٍ تُقاس بالتفاصيل لا بالمساحة. مؤتمرات، إطلاق علامات، ولحظات لا تتكرّر.",
+    hero_cta1:"ابدأ التخطيط معنا", hero_cta2:"تعرّف على خدماتنا",
+    sv_h2:"خدماتنا",
+    sv_sub:"لكل فعالية مساحتها وقصّتها. نتكفّل بها من التصميم إلى التجهيز والإدارة والتنفيذ.",
+    sv2_h:"فعاليات الشركات وإطلاق المنتجات",
+    sv2_p:"فعاليات تعكس هوية علامتك التجارية: حفلات إطلاق، واحتفالات سنوية، وتجارب تبقى في ذاكرة جمهورك.",
+    sv2_t1:"هوية بصرية", sv2_t2:"تجارب تفاعلية", sv2_t3:"إنتاج فني",
+    sv3_h:"المؤتمرات والمعارض",
+    sv3_p:"تنظيم متقن من لحظة التسجيل حتى الجلسة الختامية: الأجنحة، والصوت والصورة، وإدارة المتحدثين والحضور.",
+    sv3_t1:"تجهيز قاعات", sv3_t2:"صوت وإضاءة", sv3_t3:"إدارة حضور",
+    sv4_h:"التجهيز والإنتاج المتكامل",
+    sv4_p:"مسارح وشاشات وإضاءة وضيافة وتصوير وتوثيق، يديرها فريق واحد يتحمّل مسؤولية كل متر في المكان.",
+    sv4_t1:"مسارح وشاشات", sv4_t2:"ضيافة", sv4_t3:"تصوير وتوثيق",
+    ms_h2:"نقيس النجاح بالتفاصيل",
+    ms1:"فعالية أنجزناها", ms2:"متر مربع صمّمناه وجهّزناه", ms3:"من عملائنا يعودون إلينا", ms4:"سنوات من الخبرة الميدانية",
+    pr_h2:"من الفكرة إلى الفعالية", pr_sub:"أربع مراحل واضحة، وفريق واحد يرافقك في كلٍ منها.",
+    pr1_h:"الاستشارة", pr1_p:"نستمع لفكرتك، نفهم جمهورك وميزانيتك، ونحدّد معًا شكل النجاح.",
+    pr2_h:"التصميم", pr2_p:"مخططات المكان، الهوية البصرية، وتصوّر ثلاثي الأبعاد قبل أي تنفيذ.",
+    pr3_h:"التجهيز", pr3_p:"تعاقدات، تجهيز فني، بروفات، وجدول زمني دقيق لكل تفصيلة.",
+    pr4_h:"يوم الفعالية", pr4_p:"فريقنا في الموقع يدير كل شيء، وأنت تستمتع باللحظة مع ضيوفك.",
+    q_text:"المساحة مجرّد أرقام… حتى نملأها بالتفاصيل.<br>عندها فقط تصبح ذكرى.",
+    ct_h2:"لنخطّط لفعاليتك",
+    ct_sub:"احكِ لنا عن مناسبتك، وسنعود إليك خلال ٢٤ ساعة باستشارة مجانية وتصوّر مبدئي.",
+    ct_k1:"هاتف / واتساب", ct_k2:"البريد", ct_k3:"المقر", ct_v3:"الرياض، السعودية", ct_k3b:"فرع", ct_v3b:"دمشق، سوريا",
+    ct_k4:"أوقات العمل", ct_v4:"الأحد – الخميس · 10ص – 6م",
+    f_name:"الاسم", f_phone:"رقم الهاتف", f_type:"نوع الفعالية",
+    f_opt0:"اختر…", f_opt1:"مناسبة خاصة", f_opt2:"فعالية شركة / إطلاق منتج", f_opt3:"مؤتمر / معرض", f_opt4:"أخرى",
+    f_date:"التاريخ المتوقع", f_date_ph:"مثال: ١٥ مارس ٢٠٢٦ أو لم يُحدّد بعد", f_msg:"حدّثنا عن فكرتك",
+    f_msg_ph:"عدد الضيوف، المكان إن وُجد، أي تفاصيل تهمك…",
+    f_send:"أرسل الطلب",
+    pop_title:"تم إرسال طلبك", pop_msg:"فتحنا لك واتساب وبه تفاصيل طلبك — اضغط إرسال داخل واتساب وسنعود إليك قريبًا.", pop_btn:"تمام",
+    title:"m² — شريكك في كل متر مربع | تنظيم فعاليات"
+  },
+  en: {
+    nav_services:"Services", nav_process:"How we work", nav_about:"About", nav_cta:"Book a consultation",
+    hero_h1:"Your partner in <em>every square meter</em> of your next event",
+    hero_sub:"From the first idea to the last guest, we design and run events measured by their details, not their size. Conferences, brand launches, and the moments that only happen once.",
+    hero_cta1:"Start planning with us", hero_cta2:"See what we do",
+    sv_h2:"Services",
+    sv_sub:"Every event is a space with a story. We handle all of it, from design to setup to running the day.",
+    sv2_h:"Corporate events & product launches",
+    sv2_p:"Events that carry your brand: launch nights, annual celebrations, and experiences your audience actually remembers.",
+    sv2_t1:"Brand identity", sv2_t2:"Interactive experiences", sv2_t3:"Art production",
+    sv3_h:"Conferences & exhibitions",
+    sv3_p:"Handled properly from the registration desk to the closing session: booths, sound and visuals, and speaker and attendee management.",
+    sv3_t1:"Venue setup", sv3_t2:"Sound & lighting", sv3_t3:"Attendee management",
+    sv4_h:"Full production & setup",
+    sv4_p:"Stages, screens, lighting, catering, and photography, run by one team that owns every meter of the venue.",
+    sv4_t1:"Stages & screens", sv4_t2:"Catering", sv4_t3:"Photo & video",
+    ms_h2:"Success is in the details",
+    ms1:"Events delivered", ms2:"Square meters designed and built", ms3:"Clients who come back", ms4:"Years in the field",
+    pr_h2:"From idea to event", pr_sub:"Four clear stages, with the same team beside you through all of them.",
+    pr1_h:"Consultation", pr1_p:"We listen to your idea, get to know your audience and budget, and agree on what success looks like.",
+    pr2_h:"Design", pr2_p:"Floor plans, visual identity, and a 3D preview before anything is built.",
+    pr3_h:"Preparation", pr3_p:"Contracts, technical setup, rehearsals, and a timeline precise to every detail.",
+    pr4_h:"Event day", pr4_p:"Our team runs everything on site while you enjoy the day with your guests.",
+    q_text:"Space is just numbers, until you fill it with detail.<br>That is when it turns into a memory.",
+    ct_h2:"Let's plan your event",
+    ct_sub:"Tell us about your event and we'll reply within 24 hours with a free consultation and a first concept.",
+    ct_k1:"Phone / WhatsApp", ct_k2:"Email", ct_k3:"Headquarters", ct_v3:"Riyadh, Saudi Arabia", ct_k3b:"Branch", ct_v3b:"Damascus, Syria",
+    ct_k4:"Working hours", ct_v4:"Sun – Thu · 10am – 6pm",
+    f_name:"Name", f_phone:"Phone number", f_type:"Event type",
+    f_opt0:"Choose…", f_opt1:"Private event", f_opt2:"Corporate / product launch", f_opt3:"Conference / exhibition", f_opt4:"Other",
+    f_date:"Expected date", f_date_ph:"e.g. 15 March 2026, or not sure yet", f_msg:"Tell us about your idea",
+    f_msg_ph:"Guest count, venue if you have one, and anything else we should know…",
+    f_send:"Send request",
+    pop_title:"Request ready", pop_msg:"We've opened WhatsApp with your details filled in. Just hit send there and we'll get back to you soon.", pop_btn:"Got it",
+    title:"m² — Your Partner in Every Square Meter | Event Management"
+  }
+};
+
+var lang = "ar";
+var root = document.documentElement;
+var langTgl = document.getElementById("langTgl");
+
+function applyLang(l){
+  lang = l;
+  var dict = I18N[l];
+  root.setAttribute("lang", l);
+  root.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+  document.title = dict.title;
+  langTgl.textContent = l === "ar" ? "EN" : "عربي";
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k = el.getAttribute("data-i18n");
+    if(dict[k] !== undefined) el.innerHTML = dict[k];
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
+    var k = el.getAttribute("data-i18n-ph");
+    if(dict[k] !== undefined) el.setAttribute("placeholder", dict[k]);
+  });
+  refreshCounters();
+}
+langTgl.addEventListener("click", function(){ applyLang(lang === "ar" ? "en" : "ar"); });
+
+/* ================= year ================= */
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* ================= header + ruler scroll progress ================= */
+var header = document.getElementById("header");
+var rp = document.querySelector(".ruler-progress");
+function onScroll(){
+  header.classList.toggle("scrolled", scrollY > 30);
+  var h = document.documentElement;
+  var p = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+  rp.style.setProperty("--scroll", p + "%");
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+/* ================= mobile menu ================= */
+var btn = document.getElementById("menuBtn"), list = document.getElementById("navList");
+btn.addEventListener("click", function(){
+  var open = list.classList.toggle("open");
+  btn.classList.toggle("open", open);
+  btn.setAttribute("aria-expanded", open);
+});
+list.querySelectorAll("a").forEach(function(a){
+  a.addEventListener("click", function(){ list.classList.remove("open"); btn.classList.remove("open"); });
+});
+
+/* ================= reveal on scroll ================= */
+var io = new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+  });
+}, {threshold:.18});
+document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+
+/* ================= counters ================= */
+function fmt(n){ return n.toLocaleString(lang === "ar" ? "ar-SY" : "en-US"); }
+function renderNum(el, v){
+  var sfx = el.dataset.suffix;
+  var tail = sfx === "pct" ? "<i>%</i>" : (sfx === "plus" ? "<i>+</i>" : "");
+  el.innerHTML = fmt(v) + tail;
+}
+function refreshCounters(){
+  document.querySelectorAll(".num[data-done]").forEach(function(el){
+    renderNum(el, +el.dataset.count);
+  });
+}
+var cio = new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(!e.isIntersecting) return;
+    var el = e.target, target = +el.dataset.count;
+    cio.unobserve(el);
+    var dur = 1600, t0 = performance.now();
+    function tick(t){
+      var k = Math.min((t - t0)/dur, 1), eased = 1 - Math.pow(1-k, 3);
+      renderNum(el, Math.round(target * eased));
+      if(k < 1) requestAnimationFrame(tick);
+      else el.dataset.done = "1";
+    }
+    requestAnimationFrame(tick);
+  });
+}, {threshold:.5});
+document.querySelectorAll(".num").forEach(function(el){ cio.observe(el); });
+
+/* ================= form -> WhatsApp + success popup ================= */
+var WA_NUMBER = "966534722213"; // +966 53 472 2213, digits only for wa.me
+var modal = document.getElementById("okModal");
+
+function openModal(){
+  modal.classList.add("show");
+  modal.setAttribute("aria-hidden","false");
+  document.body.style.overflow = "hidden";
+}
+function closeModal(){
+  modal.classList.remove("show");
+  modal.setAttribute("aria-hidden","true");
+  document.body.style.overflow = "";
+}
+modal.addEventListener("click", function(e){ if(e.target === modal) closeModal(); });
+document.getElementById("okClose").addEventListener("click", closeModal);
+document.getElementById("okBtn").addEventListener("click", closeModal);
+addEventListener("keydown", function(e){ if(e.key === "Escape" && modal.classList.contains("show")) closeModal(); });
+
+document.getElementById("leadForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  if(!this.checkValidity()){ this.reportValidity(); return; }
+  var f = this, el = f.elements, L = (lang === "ar");
+  var name = el["name"].value.trim(),
+      phone = el["phone"].value.trim(),
+      type = el["type"].value,
+      date = el["date"].value.trim(),
+      msg = el["message"].value.trim();
+
+  // build a tidy WhatsApp message in the active language
+  var lines = L
+    ? ["مرحبًا m²، أرغب بالاستفسار عن تنظيم فعالية:",
+       "الاسم: " + name,
+       "الهاتف: " + phone,
+       "نوع الفعالية: " + type,
+       date ? "التاريخ المتوقع: " + date : null,
+       msg ? "التفاصيل: " + msg : null]
+    : ["Hello m², I'd like to ask about organizing an event:",
+       "Name: " + name,
+       "Phone: " + phone,
+       "Event type: " + type,
+       date ? "Expected date: " + date : null,
+       msg ? "Details: " + msg : null];
+  var text = encodeURIComponent(lines.filter(Boolean).join("\n"));
+
+  // open WhatsApp in a new tab, then confirm with the popup
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + text, "_blank");
+  openModal();
+  f.reset();
+});
+</script>
+</body>
+</html>
